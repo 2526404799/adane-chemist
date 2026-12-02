@@ -2,7 +2,7 @@
 // e.g. image: "images/mug.jpg" — otherwise a coloured placeholder is shown.
 const PRODUCTS = [
   { id: 1, name: "perfectil max", category: "supplement", price:300,
-    hue: 24, featured: true, image: "a.webp",description: "Supports skin health and radiance." },
+    hue: 24, featured: true, image: "a.webp", description: "Supports skin health and radiance." },
   { id: 2, name: "wellman max", category: "supplement", price: 300,
     hue: 140, featured: false, image: "b.webp", description: "Natural stress relief, energy & immune support." },
   { id: 3, name: "nature's bounty L-Arginine 1000mg capsules", category: "supplement", price: 370,
